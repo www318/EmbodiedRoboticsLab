@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    env:
+      PYTHONPATH: ${{ github.workspace }}
+      # Linux runners have no display: MuJoCo offscreen rendering uses EGL
+      MUJOCO_GL: ${{ matrix.os == 'ubuntu-latest' && 'egl' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Linux GL libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libegl1 libgl1 libgles2 libglfw3
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.11"
+
+      - name: Create environment and install dependencies
+        run: |
+          uv venv --python 3.11 .venv
+          uv pip install --python .venv/bin/python -e ".[dev]" || (
+            uv pip install --python .venv/bin/python \
+              "numpy>=1.26,<2.3" "scipy>=1.13" "mujoco>=3.2,<3.5" \
+              "opencv-python-headless>=4.10" "pyyaml>=6.0" "h5py>=3.10" \
+              "pytest>=8.0" "pytest-cov>=5.0" "ruff>=0.6" &&
+            uv pip install --python .venv/bin/python pip setuptools wheel &&
+            .venv/bin/python -m pip install --no-build-isolation --no-deps .
+          )
+
+      - name: Build web console (Node.js)
+        run: |
+          cd apps/web-console
+          npm ci
+          npm run build
+
+      - name: Lint (Ruff)
+        run: .venv/bin/ruff check robotics simulation hardware runtime intelligence recording apps tests benchmarks
+
+      - name: Unit / simulation / integration / e2e tests
+        run: .venv/bin/python -m pytest -q
+
+      - name: End-to-end demo
+        run: .venv/bin/python -m apps.cli demo --no-record

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+/build/
+/apps/web-console/node_modules/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tmp/
+
+# Experiment outputs / recordings (generated)
+recordings/run_*/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# MuJoCo runtime log
+MUJOCO_LOG.TXT
+
+# Note: apps/web-console/dist is intentionally tracked so `make serve` works without Node.js.
+
+# Local personal documents and secrets
+*简历*
+*证件照*
+*resume*
+*.docx
+*.pdf
+.env*
+*.pem
+*.key

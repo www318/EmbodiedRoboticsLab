@@ -1,0 +1,12 @@
+{
+  "target_duration_s": 1800.0,
+  "sim_duration_s": 1801.0559999998163,
+  "cycles": 75,
+  "successes": 75,
+  "success_rate": 1.0,
+  "failures": [],
+  "finite_state_ok": true,
+  "unexpected_exception": null,
+  "wall_duration_s": 56.293652083026245,
+  "sim_speed_factor": 31.993944847342277
+}

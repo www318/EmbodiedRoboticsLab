@@ -1,0 +1,18 @@
+
+=== Embodied Robotics Lab demo: tabletop pick-and-place (vision mode) ===
+instruction: 找到桌面上的红色方块，绕开障碍物，将其抓取并放置到右侧容器中。
+status=succeeded success=True failure_reason=None
+message=task 'pick_and_place' completed
+sim_duration=16.49s wall_duration=0.76s recoveries=0 steps=10
+  [STEP    ] detect_object    success=True  reason=-                  sim=0.00s  found red_cube at [0.503, 0.079, 0.42]
+  [STEP    ] open_gripper     success=True  reason=-                  sim=0.35s  gripper opened
+  [STEP    ] approach         success=True  reason=-                  sim=3.81s  at pregrasp above red_cube
+  [STEP    ] grasp            success=True  reason=-                  sim=2.47s  grasped red_cube
+  [STEP    ] verify           success=True  reason=-                  sim=0.00s  grasp of red_cube verified
+  [STEP    ] lift             success=True  reason=-                  sim=1.92s  lifted red_cube
+  [STEP    ] verify           success=True  reason=-                  sim=0.00s  grasp of red_cube verified
+  [STEP    ] transport        success=True  reason=-                  sim=1.84s  above right_bin with red_cube
+  [STEP    ] place            success=True  reason=-                  sim=6.10s  placed red_cube in right_bin
+  [STEP    ] verify           success=True  reason=-                  sim=0.00s  red_cube verified inside right_bin
+recording_dir=recordings/run_000001
+ground-truth red_cube position: [0.551, -0.2997, 0.4279]

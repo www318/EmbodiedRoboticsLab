@@ -1,0 +1,88 @@
+<mujoco model="erl_tabletop">
+  <!-- Embodied Robotics Lab tabletop scene.
+       World frame = robot base frame ("robot_base"): Panda is fixed at the origin, z up.
+       Table top surface is at z = 0.40 m. -->
+  <compiler angle="radian" autolimits="true" meshdir="../robots/franka_emika_panda/assets"/>
+  <include file="../robots/franka_emika_panda/panda_torque.xml"/>
+
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" cone="pyramidal" iterations="50"/>
+
+  <visual>
+    <global offwidth="640" offheight="480" azimuth="135" elevation="-25"/>
+    <headlight diffuse="0.30 0.30 0.30" ambient="0.25 0.25 0.25" specular="0.05 0.05 0.05"/>
+    <map znear="0.02" zfar="4"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <quality offsamples="4"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.35 0.45 0.55" rgb2="0.1 0.1 0.12" width="512" height="3072"/>
+    <texture type="2d" name="grid" builtin="checker" mark="edge" rgb1="0.22 0.24 0.27" rgb2="0.17 0.19 0.22"
+      markrgb="0.35 0.38 0.42" width="300" height="300"/>
+    <material name="floor_mat" texture="grid" texuniform="true" texrepeat="8 8" reflectance="0.05"/>
+    <material name="table_mat" rgba="0.62 0.52 0.40 1" specular="0.1" shininess="0.1"/>
+    <material name="cube_red" rgba="0.85 0.08 0.08 1"/>
+    <material name="cube_blue" rgba="0.08 0.20 0.85 1"/>
+    <material name="bin_mat" rgba="0.25 0.42 0.25 1"/>
+    <material name="bin_left_mat" rgba="0.35 0.35 0.38 1"/>
+    <material name="obstacle_mat" rgba="0.55 0.55 0.58 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0.6 0.0 1.8" dir="0 0 -1" directional="true" diffuse="0.40 0.40 0.40" specular="0.1 0.1 0.1"/>
+    <light pos="0.3 0.8 1.2" dir="-0.2 -0.6 -1" diffuse="0.18 0.18 0.18"/>
+    <light pos="0.3 -0.8 1.2" dir="-0.2 0.6 -1" diffuse="0.18 0.18 0.18"/>
+    <geom name="floor" type="plane" size="0 0 0.05" pos="0 0 -0.01" material="floor_mat" contype="0" conaffinity="0"/>
+
+    <!-- Table: top surface at z = 0.40 -->
+    <body name="table" pos="0.60 0.00 0.175">
+      <geom name="table_geom" type="box" size="0.42 0.55 0.225" material="table_mat" friction="0.8 0.005 0.0001"/>
+    </body>
+
+    <!-- Free-joint cubes: poses are set at reset for fixed or randomised scenes -->
+    <body name="red_cube" pos="0.50 0.08 0.422">
+      <freejoint name="red_cube_free"/>
+      <inertial pos="0 0 0" mass="0.08" diaginertia="8.533e-6 8.533e-6 8.533e-6"/>
+      <geom name="red_cube_geom" type="box" size="0.02 0.02 0.02" material="cube_red" friction="1.0 0.005 0.0001" condim="3"/>
+    </body>
+    <body name="blue_cube" pos="0.46 -0.10 0.422">
+      <freejoint name="blue_cube_free"/>
+      <inertial pos="0 0 0" mass="0.08" diaginertia="8.533e-6 8.533e-6 8.533e-6"/>
+      <geom name="blue_cube_geom" type="box" size="0.02 0.02 0.02" material="cube_blue" friction="1.0 0.005 0.0001" condim="3"/>
+    </body>
+
+    <!-- Static obstacle pillar on the table (between robot and objects) -->
+    <body name="obstacle" pos="0.40 -0.02 0.46">
+      <geom name="obstacle_geom" type="box" size="0.022 0.022 0.06" material="obstacle_mat" friction="0.8 0.005 0.0001"/>
+    </body>
+
+    <!-- Right bin (robot's right, -y): target container. Open-top walled tray. -->
+    <body name="right_bin" pos="0.55 -0.30 0.40">
+      <geom name="right_bin_floor" type="box" size="0.08 0.08 0.004" pos="0 0 0.004" material="bin_mat" friction="0.9 0.005 0.0001"/>
+      <geom name="right_bin_xp" type="box" size="0.004 0.084 0.03" pos="0.08 0 0.034" material="bin_mat"/>
+      <geom name="right_bin_xn" type="box" size="0.004 0.084 0.03" pos="-0.08 0 0.034" material="bin_mat"/>
+      <geom name="right_bin_yp" type="box" size="0.08 0.004 0.03" pos="0 0.08 0.034" material="bin_mat"/>
+      <geom name="right_bin_yn" type="box" size="0.08 0.004 0.03" pos="0 -0.08 0.034" material="bin_mat"/>
+    </body>
+
+    <!-- Left bin (robot's left, +y): distractor / alternative destination -->
+    <body name="left_bin" pos="0.55 0.30 0.40">
+      <geom name="left_bin_floor" type="box" size="0.08 0.08 0.004" pos="0 0 0.004" material="bin_left_mat" friction="0.9 0.005 0.0001"/>
+      <geom name="left_bin_xp" type="box" size="0.004 0.084 0.03" pos="0.08 0 0.034" material="bin_left_mat"/>
+      <geom name="left_bin_xn" type="box" size="0.004 0.084 0.03" pos="-0.08 0 0.034" material="bin_left_mat"/>
+      <geom name="left_bin_yp" type="box" size="0.08 0.004 0.03" pos="0 0.08 0.034" material="bin_left_mat"/>
+      <geom name="left_bin_yn" type="box" size="0.08 0.004 0.03" pos="0 -0.08 0.034" material="bin_left_mat"/>
+    </body>
+
+    <!-- Overhead RGB-D camera (eye-to-hand), looks straight down at the workspace.
+         MuJoCo camera convention: looks along -z, +y up. Image up = +x world, image right = -y world. -->
+    <camera name="rgbd" pos="1.02 0.00 1.02" xyaxes="0.00000 1.00000 0.00000 -0.73106 0.00000 0.68232" fovy="50"/>
+    <camera name="overview" pos="1.55 -1.05 1.25" xyaxes="0.68070 0.73256 0 -0.34712 0.32254 0.88061" fovy="45"/>
+  </worldbody>
+
+  <contact>
+    <exclude body1="link0" body2="link1"/>
+    <!-- Allow the fingers to touch the tray walls without flagging planning collisions
+         (handled in code via Allowed Collision Matrix for grasp planning). -->
+  </contact>
+</mujoco>

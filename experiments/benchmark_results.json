@@ -1,0 +1,2957 @@
+{
+  "created_at": 1797849991.320353,
+  "wall_duration": 56.83509397506714,
+  "perception_mode": "vision",
+  "architecture": {
+    "python": "3.11",
+    "physics": "MuJoCo 3.4",
+    "robot": "Franka Panda (7-DoF, torque control)",
+    "planner": "RRT-Connect + shortcut smoothing",
+    "controller": "joint PD + gravity compensation @ 100 Hz, physics @ 500 Hz"
+  },
+  "summary": {
+    "all": {
+      "trials": 120,
+      "successes": 120,
+      "success_rate": 1.0,
+      "physics_in_bin_successes": 120,
+      "physics_in_bin_rate": 1.0,
+      "verification_mismatches": 0,
+      "recoveries_total": 0,
+      "trials_with_recovery": 0,
+      "mean_sim_duration": 9.150949999999726,
+      "mean_wall_duration": 0.47111679932859263,
+      "planning_count": 360,
+      "planning_mean_s": 0.006570680351837332,
+      "planning_p95_s": 0.021815346501534806,
+      "planning_max_s": 0.03376716701313853,
+      "detect_mean_error_mm": 3.2365071504794396,
+      "detect_max_error_mm": 3.7720302240313694,
+      "failure_counts": {}
+    },
+    "fixed": {
+      "trials": 20,
+      "successes": 20,
+      "success_rate": 1.0,
+      "physics_in_bin_successes": 20,
+      "physics_in_bin_rate": 1.0,
+      "verification_mismatches": 0,
+      "recoveries_total": 0,
+      "trials_with_recovery": 0,
+      "mean_sim_duration": 9.593999999999875,
+      "mean_wall_duration": 0.4887343479611445,
+      "planning_count": 60,
+      "planning_mean_s": 0.00767501395700189,
+      "planning_p95_s": 0.022377325012348587,
+      "planning_max_s": 0.026267583016306162,
+      "detect_mean_error_mm": 3.6986754385861556,
+      "detect_max_error_mm": 3.6986754385861564,
+      "failure_counts": {}
+    },
+    "random": {
+      "trials": 100,
+      "successes": 100,
+      "success_rate": 1.0,
+      "physics_in_bin_successes": 100,
+      "physics_in_bin_rate": 1.0,
+      "verification_mismatches": 0,
+      "recoveries_total": 0,
+      "trials_with_recovery": 0,
+      "mean_sim_duration": 9.062339999999697,
+      "mean_wall_duration": 0.46759328960208224,
+      "planning_count": 300,
+      "planning_mean_s": 0.006349813630804419,
+      "planning_p95_s": 0.019697141979122552,
+      "planning_max_s": 0.03376716701313853,
+      "detect_mean_error_mm": 3.1440734928580962,
+      "detect_max_error_mm": 3.7720302240313694,
+      "failure_counts": {}
+    }
+  },
+  "trials": [
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.5490711670136079,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0017402080120518804,
+        0.021731375018134713,
+        0.0014724170323461294
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.515399792115204,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0022540829377248883,
+        0.01978095795493573,
+        0.0013369169319048524
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4647260840283707,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0024535839911550283,
+        0.01224533305503428,
+        0.0009380829287692904
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4935913330409676,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.00256304198410362,
+        0.023989000008441508,
+        0.0010998329380527139
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4748016250086948,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0021869579795747995,
+        0.017652084003202617,
+        0.0010024169459939003
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.47173337498679757,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.00200729095377028,
+        0.021420958917587996,
+        0.0008399999933317304
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4738447079434991,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.001960500027053058,
+        0.02229250001255423,
+        0.0008134590461850166
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.48960816604085267,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0022309169871732593,
+        0.02145808399654925,
+        0.0007302499143406749
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4754602500470355,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0020869580330327153,
+        0.02436187502462417,
+        0.0010936249746009707
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.5331021250458434,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.002249249955639243,
+        0.020842541940510273,
+        0.0012395840603858232
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.47334820905234665,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0023483330151066184,
+        0.01958541595377028,
+        0.0014069589087739587
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4822680000215769,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0022990829311311245,
+        0.017751832958310843,
+        0.0009193330770358443
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4709957910235971,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0024754590122029185,
+        0.017274041892960668,
+        0.0009151250123977661
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.47806816594675183,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0017262090696021914,
+        0.026267583016306162,
+        0.0009477079147472978
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4711705419467762,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.001948875025846064,
+        0.01844545907806605,
+        0.0008217500289902091
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4656541249714792,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0024878329131752253,
+        0.017809374956414104,
+        0.0009104999480769038
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.5225354589056224,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0026724589988589287,
+        0.01686041592620313,
+        0.001281667035073042
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.4738322499906644,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0024053750094026327,
+        0.015839708968997,
+        0.0010135839693248272
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.5223614170681685,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0016627920558676124,
+        0.01866329205222428,
+        0.0008800410432741046
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.593999999999873,
+      "wall_duration": 0.47311437502503395,
+      "recoveries": 0,
+      "seed": null,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0036986754385861563,
+      "planning_times": [
+        0.0022228340385481715,
+        0.02184645796660334,
+        0.0007372500840574503
+      ],
+      "recording_dir": null,
+      "scene": "fixed"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.761999999999595,
+      "wall_duration": 0.4436329579912126,
+      "recoveries": 0,
+      "seed": 0,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5502,
+        -0.2988,
+        0.4279
+      ],
+      "detect_error_m": 0.003456817772414322,
+      "planning_times": [
+        0.0013704589800909162,
+        0.010532125015743077,
+        0.0007773749530315399
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.277999999999434,
+      "wall_duration": 0.45137820905074477,
+      "recoveries": 0,
+      "seed": 1,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.0036549418620029097,
+      "planning_times": [
+        0.000840459018945694,
+        0.014815583010204136,
+        0.0008190830703824759
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.881999999999636,
+      "wall_duration": 0.44572558405343443,
+      "recoveries": 0,
+      "seed": 2,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5506,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0029833177417711433,
+      "planning_times": [
+        0.001959040993824601,
+        0.016768209054134786,
+        0.0007427081000059843
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.819999999999615,
+      "wall_duration": 0.4531797079835087,
+      "recoveries": 0,
+      "seed": 3,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5501,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.003440256996107379,
+      "planning_times": [
+        0.0021862919675186276,
+        0.018500625039450824,
+        0.0009857499971985817
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.333999999999786,
+      "wall_duration": 0.45622708299197257,
+      "recoveries": 0,
+      "seed": 4,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5515,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.002848673215771239,
+      "planning_times": [
+        0.0016919999616220593,
+        0.01320012507494539,
+        0.0009493330726400018
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 10.18400000000007,
+      "wall_duration": 0.48016158305108547,
+      "recoveries": 0,
+      "seed": 5,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5519,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003411346206074688,
+      "planning_times": [
+        0.0021727500716224313,
+        0.0145308340433985,
+        0.0008155830437317491
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.939999999999655,
+      "wall_duration": 0.4483668329194188,
+      "recoveries": 0,
+      "seed": 6,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0030033133896775303,
+      "planning_times": [
+        0.0017127080354839563,
+        0.012410791008733213,
+        0.0010470000561326742
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.365999999999463,
+      "wall_duration": 0.46946975006721914,
+      "recoveries": 0,
+      "seed": 7,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5514,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.0034663593172239143,
+      "planning_times": [
+        0.0011176250409334898,
+        0.012967374990694225,
+        0.0012770829489454627
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.155999999999393,
+      "wall_duration": 0.4395493749761954,
+      "recoveries": 0,
+      "seed": 8,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5523,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.003622624926126247,
+      "planning_times": [
+        0.0011791669530794024,
+        0.01868512504734099,
+        0.0010698329424485564
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.753999999999593,
+      "wall_duration": 0.431960333022289,
+      "recoveries": 0,
+      "seed": 9,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2988,
+        0.4279
+      ],
+      "detect_error_m": 0.0024541920751542995,
+      "planning_times": [
+        0.002701665973290801,
+        0.007223709020763636,
+        0.0008163339225575328
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.649999999999558,
+      "wall_duration": 0.4967865409562364,
+      "recoveries": 0,
+      "seed": 10,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5488,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.002759508060332567,
+      "planning_times": [
+        0.0027290410362184048,
+        0.009662290918640792,
+        0.0007719999412074685
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.307999999999778,
+      "wall_duration": 0.46426295896526426,
+      "recoveries": 0,
+      "seed": 11,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0034023212998602003,
+      "planning_times": [
+        0.0015997920418158174,
+        0.017897167010232806,
+        0.0014499169774353504
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.11799999999938,
+      "wall_duration": 0.44785662495996803,
+      "recoveries": 0,
+      "seed": 12,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5523,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0033489590890788726,
+      "planning_times": [
+        0.0010744999162852764,
+        0.015942791011184454,
+        0.001683125039562583
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.56399999999953,
+      "wall_duration": 0.43848324997816235,
+      "recoveries": 0,
+      "seed": 13,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2994,
+        0.4279
+      ],
+      "detect_error_m": 0.003150224031178549,
+      "planning_times": [
+        0.0014517500530928373,
+        0.015390082960948348,
+        0.0007501669460907578
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.909999999999645,
+      "wall_duration": 0.44311933405697346,
+      "recoveries": 0,
+      "seed": 14,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5509,
+        -0.2988,
+        0.4279
+      ],
+      "detect_error_m": 0.003380534685599906,
+      "planning_times": [
+        0.0019198750378564,
+        0.009087958023883402,
+        0.0011233750265091658
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.949999999999992,
+      "wall_duration": 0.47521075000986457,
+      "recoveries": 0,
+      "seed": 15,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5521,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.00322494179983941,
+      "planning_times": [
+        0.002330959076061845,
+        0.016731790965422988,
+        0.0009332500630989671
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.113999999999713,
+      "wall_duration": 0.461903708986938,
+      "recoveries": 0,
+      "seed": 16,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5509,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.003186721050671104,
+      "planning_times": [
+        0.0012713749893009663,
+        0.010021042078733444,
+        0.0008646249771118164
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.815999999999613,
+      "wall_duration": 0.45546829095110297,
+      "recoveries": 0,
+      "seed": 17,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5486,
+        -0.2989,
+        0.4279
+      ],
+      "detect_error_m": 0.0033260117885591874,
+      "planning_times": [
+        0.0012740419479086995,
+        0.022404458024539053,
+        0.0010250830091536045
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.539999999999855,
+      "wall_duration": 0.4775270000100136,
+      "recoveries": 0,
+      "seed": 18,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5524,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.002756290803512251,
+      "planning_times": [
+        0.0025218749651685357,
+        0.01760170899797231,
+        0.0012224999954923987
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.223999999999416,
+      "wall_duration": 0.4966799170942977,
+      "recoveries": 0,
+      "seed": 19,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5517,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0036001721971249136,
+      "planning_times": [
+        0.0010557500645518303,
+        0.014906540978699923,
+        0.0009107920341193676
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.201999999999742,
+      "wall_duration": 0.4635232500731945,
+      "recoveries": 0,
+      "seed": 20,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003369150273299916,
+      "planning_times": [
+        0.002353249932639301,
+        0.019620666978880763,
+        0.0010327920317649841
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.545999999999857,
+      "wall_duration": 0.4912586249411106,
+      "recoveries": 0,
+      "seed": 21,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2987,
+        0.4279
+      ],
+      "detect_error_m": 0.003018911029671629,
+      "planning_times": [
+        0.001989083015359938,
+        0.011749707977287471,
+        0.0013717919355258346
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.659999999999561,
+      "wall_duration": 0.4384593330323696,
+      "recoveries": 0,
+      "seed": 22,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5505,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0026243935648125336,
+      "planning_times": [
+        0.0014709170209243894,
+        0.01073908293619752,
+        0.001161790918558836
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.61399999999988,
+      "wall_duration": 0.4667728750500828,
+      "recoveries": 0,
+      "seed": 23,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5519,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.003042400822745206,
+      "planning_times": [
+        0.0019032080890610814,
+        0.016875749919563532,
+        0.0008801670046523213
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.087999999999704,
+      "wall_duration": 0.4579234580742195,
+      "recoveries": 0,
+      "seed": 24,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0030464447728959024,
+      "planning_times": [
+        0.0020423749228939414,
+        0.01900883298367262,
+        0.0014629580546170473
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.633999999999553,
+      "wall_duration": 0.46395945793483406,
+      "recoveries": 0,
+      "seed": 25,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5481,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0031200441616071216,
+      "planning_times": [
+        0.0012137920130044222,
+        0.026839250000193715,
+        0.0009474169928580523
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.71799999999958,
+      "wall_duration": 0.44105499994475394,
+      "recoveries": 0,
+      "seed": 26,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5505,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0030603022407691078,
+      "planning_times": [
+        0.0015672920271754265,
+        0.012199208023957908,
+        0.001057625049725175
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.83799999999962,
+      "wall_duration": 0.4409602500963956,
+      "recoveries": 0,
+      "seed": 27,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5506,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.003309873307525923,
+      "planning_times": [
+        0.002049833070486784,
+        0.009387583006173372,
+        0.0006286660209298134
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.553999999999526,
+      "wall_duration": 0.4421558330068365,
+      "recoveries": 0,
+      "seed": 28,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5512,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.003108439699206544,
+      "planning_times": [
+        0.0010938749182969332,
+        0.015440499992109835,
+        0.0009646250400692225
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.329999999999785,
+      "wall_duration": 0.46946775005199015,
+      "recoveries": 0,
+      "seed": 29,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5506,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0035952578526376785,
+      "planning_times": [
+        0.0017845419934019446,
+        0.017380999983288348,
+        0.000970749999396503
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.153999999999726,
+      "wall_duration": 0.4540632920106873,
+      "recoveries": 0,
+      "seed": 30,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5509,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0030663551027581455,
+      "planning_times": [
+        0.001840708078816533,
+        0.01397762494161725,
+        0.000636707991361618
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.115999999999714,
+      "wall_duration": 0.5045172079699114,
+      "recoveries": 0,
+      "seed": 31,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5483,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0031540620093179926,
+      "planning_times": [
+        0.0015259579522535205,
+        0.023386874934658408,
+        0.0008082080166786909
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.441999999999823,
+      "wall_duration": 0.5503225000575185,
+      "recoveries": 0,
+      "seed": 32,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.551,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0033420850053893746,
+      "planning_times": [
+        0.00235316704493016,
+        0.01377900002989918,
+        0.00101650005672127
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.40399999999981,
+      "wall_duration": 0.46026979200541973,
+      "recoveries": 0,
+      "seed": 33,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.002828558086592921,
+      "planning_times": [
+        0.0019351249793544412,
+        0.01113295799586922,
+        0.0008185410406440496
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.011999999999345,
+      "wall_duration": 0.4208534159697592,
+      "recoveries": 0,
+      "seed": 34,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.552,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.003443815512042892,
+      "planning_times": [
+        0.0010030000703409314,
+        0.014710749965161085,
+        0.0010162919061258435
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.191999999999739,
+      "wall_duration": 0.45796808402519673,
+      "recoveries": 0,
+      "seed": 35,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5509,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003315749646786227,
+      "planning_times": [
+        0.001873791916295886,
+        0.015472416998818517,
+        0.0008938750252127647
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.111999999999712,
+      "wall_duration": 0.4713491670554504,
+      "recoveries": 0,
+      "seed": 36,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5507,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003084284449163647,
+      "planning_times": [
+        0.0025134580209851265,
+        0.011049791937693954,
+        0.0009721249807626009
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.677999999999901,
+      "wall_duration": 0.4618080840446055,
+      "recoveries": 0,
+      "seed": 37,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5519,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0029842773851981954,
+      "planning_times": [
+        0.002202708972617984,
+        0.012441499973647296,
+        0.0008112920913845301
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.749999999999591,
+      "wall_duration": 0.4504718749085441,
+      "recoveries": 0,
+      "seed": 38,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5505,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.0030872954573897293,
+      "planning_times": [
+        0.0017781669739633799,
+        0.014714500051923096,
+        0.0007365829078480601
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.34399999999979,
+      "wall_duration": 0.4771034159930423,
+      "recoveries": 0,
+      "seed": 39,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5514,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.002988145271744787,
+      "planning_times": [
+        0.0022262500133365393,
+        0.014778124983422458,
+        0.0008427499560639262
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.781999999999936,
+      "wall_duration": 0.4737231250619516,
+      "recoveries": 0,
+      "seed": 40,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0031440003860427833,
+      "planning_times": [
+        0.0016521670622751117,
+        0.01224700000602752,
+        0.0008776250761002302
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 10.088000000000038,
+      "wall_duration": 0.4728883330244571,
+      "recoveries": 0,
+      "seed": 41,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0031511969318776794,
+      "planning_times": [
+        0.0017829580465331674,
+        0.012665125075727701,
+        0.0008271250408142805
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.087999999999704,
+      "wall_duration": 0.6112115000141785,
+      "recoveries": 0,
+      "seed": 42,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5514,
+        -0.2988,
+        0.4279
+      ],
+      "detect_error_m": 0.0029697195007512217,
+      "planning_times": [
+        0.0018826249288395047,
+        0.011719124973751605,
+        0.006000458030030131
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.887999999999638,
+      "wall_duration": 0.522260749945417,
+      "recoveries": 0,
+      "seed": 43,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5481,
+        -0.2993,
+        0.4279
+      ],
+      "detect_error_m": 0.0033339733943491185,
+      "planning_times": [
+        0.0009960830211639404,
+        0.02561945898924023,
+        0.00109737494494766
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.851999999999626,
+      "wall_duration": 0.4747821670025587,
+      "recoveries": 0,
+      "seed": 44,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5503,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0030799453846325716,
+      "planning_times": [
+        0.0015406250022351742,
+        0.01915850001387298,
+        0.0009001669241115451
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.31199999999978,
+      "wall_duration": 0.4579154170351103,
+      "recoveries": 0,
+      "seed": 45,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5516,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.00277217256844228,
+      "planning_times": [
+        0.0020237499848008156,
+        0.009277833974920213,
+        0.0012095000129193068
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.091999999999706,
+      "wall_duration": 0.4921628750162199,
+      "recoveries": 0,
+      "seed": 46,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5482,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0029166673076778844,
+      "planning_times": [
+        0.0016515420284122229,
+        0.021813709056004882,
+        0.0009218339109793305
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.978000000000002,
+      "wall_duration": 0.47929045802447945,
+      "recoveries": 0,
+      "seed": 47,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.00336464204161941,
+      "planning_times": [
+        0.002602374996058643,
+        0.016300125047564507,
+        0.001211749971844256
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.46199999999983,
+      "wall_duration": 0.46468991704750806,
+      "recoveries": 0,
+      "seed": 48,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003654163587755612,
+      "planning_times": [
+        0.0014863749966025352,
+        0.012602749979123473,
+        0.0017633750103414059
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.455999999999827,
+      "wall_duration": 0.47800929204095155,
+      "recoveries": 0,
+      "seed": 49,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5514,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.00317520074561651,
+      "planning_times": [
+        0.002184291952289641,
+        0.017844750080257654,
+        0.0006990829715505242
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.499999999999508,
+      "wall_duration": 0.46181224996689707,
+      "recoveries": 0,
+      "seed": 50,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0031713433418382826,
+      "planning_times": [
+        0.0012395830126479268,
+        0.01685916690621525,
+        0.0014290829421952367
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.827999999999617,
+      "wall_duration": 0.45515004196204245,
+      "recoveries": 0,
+      "seed": 51,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.551,
+        -0.2987,
+        0.4279
+      ],
+      "detect_error_m": 0.0027464535198887946,
+      "planning_times": [
+        0.0031502910424023867,
+        0.01087724999524653,
+        0.003411624929867685
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.40599999999981,
+      "wall_duration": 0.5203727500047535,
+      "recoveries": 0,
+      "seed": 52,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.002815396359806556,
+      "planning_times": [
+        0.0019744999008253217,
+        0.014742625062353909,
+        0.0011378750205039978
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.58599999999987,
+      "wall_duration": 0.4776421249844134,
+      "recoveries": 0,
+      "seed": 53,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5514,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.003370015330042716,
+      "planning_times": [
+        0.001548208063468337,
+        0.022506667068228126,
+        0.0009732079925015569
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.329999999999785,
+      "wall_duration": 0.4687417909735814,
+      "recoveries": 0,
+      "seed": 54,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0035005705616328172,
+      "planning_times": [
+        0.001702332985587418,
+        0.016512125032022595,
+        0.0009951250394806266
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.529999999999518,
+      "wall_duration": 0.4467335829976946,
+      "recoveries": 0,
+      "seed": 55,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2994,
+        0.4279
+      ],
+      "detect_error_m": 0.003477355694404564,
+      "planning_times": [
+        0.0015529580414295197,
+        0.015584624954499304,
+        0.000738375005312264
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.999999999999675,
+      "wall_duration": 0.49725712498184294,
+      "recoveries": 0,
+      "seed": 56,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5482,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.00257810943086503,
+      "planning_times": [
+        0.0014679160667583346,
+        0.023633374948985875,
+        0.001973415957763791
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.16399999999973,
+      "wall_duration": 0.44827008398715407,
+      "recoveries": 0,
+      "seed": 57,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5511,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.003347562471748046,
+      "planning_times": [
+        0.0018304579425603151,
+        0.009915499947965145,
+        0.0010740000288933516
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.161999999999395,
+      "wall_duration": 0.4342631249455735,
+      "recoveries": 0,
+      "seed": 58,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.552,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0032427146080864166,
+      "planning_times": [
+        0.0014481249963864684,
+        0.016724374960176647,
+        0.001375791965983808
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.811999999999946,
+      "wall_duration": 0.4709299999522045,
+      "recoveries": 0,
+      "seed": 59,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5513,
+        -0.2982,
+        0.4279
+      ],
+      "detect_error_m": 0.0028979019265827017,
+      "planning_times": [
+        0.0021648750407621264,
+        0.017255374928936362,
+        0.001023540971800685
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.68799999999957,
+      "wall_duration": 0.4711314169690013,
+      "recoveries": 0,
+      "seed": 60,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5482,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0028841303131110162,
+      "planning_times": [
+        0.0014449580339714885,
+        0.026230334071442485,
+        0.0018019588897004724
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.665999999999897,
+      "wall_duration": 0.46485212491825223,
+      "recoveries": 0,
+      "seed": 61,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.552,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0034686937125282093,
+      "planning_times": [
+        0.002837750012986362,
+        0.012863958952948451,
+        0.0012224999954923987
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.889999999999972,
+      "wall_duration": 0.4725934590678662,
+      "recoveries": 0,
+      "seed": 62,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.552,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.0034842025096038097,
+      "planning_times": [
+        0.002398291020654142,
+        0.015192416962236166,
+        0.0009062080644071102
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.307999999999444,
+      "wall_duration": 0.4290495420573279,
+      "recoveries": 0,
+      "seed": 63,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5522,
+        -0.2993,
+        0.4279
+      ],
+      "detect_error_m": 0.0034658357178924282,
+      "planning_times": [
+        0.001023458898998797,
+        0.01441583305131644,
+        0.0008387500420212746
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.367999999999798,
+      "wall_duration": 0.47137816599570215,
+      "recoveries": 0,
+      "seed": 64,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5515,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.0028166288350375164,
+      "planning_times": [
+        0.0019161669770255685,
+        0.014744875021278858,
+        0.0021912079537287354
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.351999999999792,
+      "wall_duration": 0.48410845804028213,
+      "recoveries": 0,
+      "seed": 65,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5509,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003128318847587114,
+      "planning_times": [
+        0.00209566589910537,
+        0.01699479203671217,
+        0.0013092090375721455
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.85399999999996,
+      "wall_duration": 0.4786640419624746,
+      "recoveries": 0,
+      "seed": 66,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5519,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0028167382565237775,
+      "planning_times": [
+        0.0012296250788494945,
+        0.01830208406317979,
+        0.0008378749480471015
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.561999999999529,
+      "wall_duration": 0.46173633297439665,
+      "recoveries": 0,
+      "seed": 67,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5485,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0025177991798741644,
+      "planning_times": [
+        0.0010953329037874937,
+        0.03376716701313853,
+        0.0012022909941151738
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.281999999999435,
+      "wall_duration": 0.44897370890248567,
+      "recoveries": 0,
+      "seed": 68,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.003353659584507838,
+      "planning_times": [
+        0.0013583750696852803,
+        0.016330082900822163,
+        0.0007577079813927412
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.307999999999778,
+      "wall_duration": 0.46205245901364833,
+      "recoveries": 0,
+      "seed": 69,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5515,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.0031875838441370683,
+      "planning_times": [
+        0.002154499990865588,
+        0.014438749989494681,
+        0.0010559579823166132
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.557999999999861,
+      "wall_duration": 0.4783573329914361,
+      "recoveries": 0,
+      "seed": 70,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5522,
+        -0.2985,
+        0.4279
+      ],
+      "detect_error_m": 0.003010469346458512,
+      "planning_times": [
+        0.0027564590563997626,
+        0.016509084030985832,
+        0.0011840839870274067
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.34199999999979,
+      "wall_duration": 0.460825499962084,
+      "recoveries": 0,
+      "seed": 71,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5507,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0037720302240313694,
+      "planning_times": [
+        0.0019413749687373638,
+        0.01606279192492366,
+        0.0012349579483270645
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.175999999999734,
+      "wall_duration": 0.4803841250250116,
+      "recoveries": 0,
+      "seed": 72,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5479,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.002780154289533339,
+      "planning_times": [
+        0.0017596250399947166,
+        0.030618834076449275,
+        0.0009350000182166696
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.861999999999629,
+      "wall_duration": 0.44540075003169477,
+      "recoveries": 0,
+      "seed": 73,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.003056410587231488,
+      "planning_times": [
+        0.0016935000894591212,
+        0.011307334061712027,
+        0.0008736669551581144
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.34399999999979,
+      "wall_duration": 0.4730538340518251,
+      "recoveries": 0,
+      "seed": 74,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5516,
+        -0.2988,
+        0.4279
+      ],
+      "detect_error_m": 0.002789581884107558,
+      "planning_times": [
+        0.0026690419763326645,
+        0.013729166937991977,
+        0.002363000065088272
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.38599999999947,
+      "wall_duration": 0.4736321670934558,
+      "recoveries": 0,
+      "seed": 75,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5485,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.002824139237177507,
+      "planning_times": [
+        0.0011088750325143337,
+        0.02937524998560548,
+        0.0012206669198349118
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.53799999999952,
+      "wall_duration": 0.46447454195003957,
+      "recoveries": 0,
+      "seed": 76,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.552,
+        -0.2993,
+        0.4279
+      ],
+      "detect_error_m": 0.003378851590118308,
+      "planning_times": [
+        0.0012446669861674309,
+        0.012724250089377165,
+        0.000980457989498973
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.395999999999807,
+      "wall_duration": 0.4690113749820739,
+      "recoveries": 0,
+      "seed": 77,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.552,
+        -0.2987,
+        0.4279
+      ],
+      "detect_error_m": 0.0025514252679864737,
+      "planning_times": [
+        0.002532999962568283,
+        0.013304457999765873,
+        0.00095699995290488
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.229999999999418,
+      "wall_duration": 0.4504560000495985,
+      "recoveries": 0,
+      "seed": 78,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5516,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0037145797521154445,
+      "planning_times": [
+        0.0012486249906942248,
+        0.014197750017046928,
+        0.0007960000075399876
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.129999999999718,
+      "wall_duration": 0.46956633392255753,
+      "recoveries": 0,
+      "seed": 79,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5483,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0029428896645181894,
+      "planning_times": [
+        0.001706999959424138,
+        0.024342042044736445,
+        0.0009592908900231123
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.001999999999676,
+      "wall_duration": 0.45466312498319894,
+      "recoveries": 0,
+      "seed": 80,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.548,
+        -0.2993,
+        0.4279
+      ],
+      "detect_error_m": 0.002886662465786939,
+      "planning_times": [
+        0.0014046659925952554,
+        0.02431204100139439,
+        0.000948666944168508
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.677999999999567,
+      "wall_duration": 0.43502062500920147,
+      "recoveries": 0,
+      "seed": 81,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5501,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.003522071687180766,
+      "planning_times": [
+        0.0021640420891344547,
+        0.010869333986192942,
+        0.0011509170290082693
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.779999999999601,
+      "wall_duration": 0.5316180000081658,
+      "recoveries": 0,
+      "seed": 82,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.551,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0029853833289921797,
+      "planning_times": [
+        0.0016566249541938305,
+        0.01593291701283306,
+        0.0007434170693159103
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.645999999999557,
+      "wall_duration": 0.48639687499962747,
+      "recoveries": 0,
+      "seed": 83,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5483,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.0028283424988949793,
+      "planning_times": [
+        0.0017612500814720988,
+        0.019191665924154222,
+        0.0010122910607606173
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.44599999999949,
+      "wall_duration": 0.4709520830074325,
+      "recoveries": 0,
+      "seed": 84,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5515,
+        -0.2993,
+        0.4279
+      ],
+      "detect_error_m": 0.0030736730983014736,
+      "planning_times": [
+        0.0019311250653117895,
+        0.015141250099986792,
+        0.001724041998386383
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.273999999999766,
+      "wall_duration": 0.45810741593595594,
+      "recoveries": 0,
+      "seed": 85,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5508,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0033762044801030153,
+      "planning_times": [
+        0.0019327910849824548,
+        0.015436040936037898,
+        0.0007369170198217034
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.611999999999545,
+      "wall_duration": 0.4504438750445843,
+      "recoveries": 0,
+      "seed": 86,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5486,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.0027840176593815083,
+      "planning_times": [
+        0.0013530830619856715,
+        0.02115016698371619,
+        0.0007596670184284449
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.789999999999939,
+      "wall_duration": 0.46944058290682733,
+      "recoveries": 0,
+      "seed": 87,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5524,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0029763956493739554,
+      "planning_times": [
+        0.0025955840246751904,
+        0.013304749969393015,
+        0.0011080829426646233
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.533999999999853,
+      "wall_duration": 0.4625788329867646,
+      "recoveries": 0,
+      "seed": 88,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5513,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003653332296114584,
+      "planning_times": [
+        0.0017255420098081231,
+        0.015818290994502604,
+        0.0024912080261856318
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.747999999999925,
+      "wall_duration": 0.4667972079478204,
+      "recoveries": 0,
+      "seed": 89,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5521,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003236576627979598,
+      "planning_times": [
+        0.002205083961598575,
+        0.01638670894317329,
+        0.0009349159663543105
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.637999999999888,
+      "wall_duration": 0.5618408339796588,
+      "recoveries": 0,
+      "seed": 90,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5515,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0036624188800998742,
+      "planning_times": [
+        0.0026279999874532223,
+        0.0133304160553962,
+        0.002039250102825463
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.141999999999388,
+      "wall_duration": 0.4290842079790309,
+      "recoveries": 0,
+      "seed": 91,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5519,
+        -0.299,
+        0.4279
+      ],
+      "detect_error_m": 0.0032632269735610605,
+      "planning_times": [
+        0.0018953339895233512,
+        0.013697167043574154,
+        0.0008102499414235353
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.781999999999602,
+      "wall_duration": 0.4572542910464108,
+      "recoveries": 0,
+      "seed": 92,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5483,
+        -0.2991,
+        0.4279
+      ],
+      "detect_error_m": 0.002708212387276016,
+      "planning_times": [
+        0.0013261249987408519,
+        0.027222916949540377,
+        0.0008289580000564456
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.437999999999821,
+      "wall_duration": 0.4588768749963492,
+      "recoveries": 0,
+      "seed": 93,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5515,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.002660865042982152,
+      "planning_times": [
+        0.003710084012709558,
+        0.008779583964496851,
+        0.0012669999850913882
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.723999999999917,
+      "wall_duration": 0.4928581250132993,
+      "recoveries": 0,
+      "seed": 94,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.0035935435831941187,
+      "planning_times": [
+        0.003461457905359566,
+        0.018723791930824518,
+        0.002075833035632968
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.305999999999443,
+      "wall_duration": 0.43313254206441343,
+      "recoveries": 0,
+      "seed": 95,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5517,
+        -0.2992,
+        0.4279
+      ],
+      "detect_error_m": 0.0029913379984304205,
+      "planning_times": [
+        0.0008270840626209974,
+        0.018504583975300193,
+        0.0008406250271946192
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.909999999999979,
+      "wall_duration": 0.47256758296862245,
+      "recoveries": 0,
+      "seed": 96,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5518,
+        -0.2983,
+        0.4279
+      ],
+      "detect_error_m": 0.003242109008748919,
+      "planning_times": [
+        0.002483000047504902,
+        0.012563583091832697,
+        0.0006274170009419322
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.093999999999706,
+      "wall_duration": 0.45158358407206833,
+      "recoveries": 0,
+      "seed": 97,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5512,
+        -0.2986,
+        0.4279
+      ],
+      "detect_error_m": 0.0029437721636206404,
+      "planning_times": [
+        0.0017108749598264694,
+        0.012224791920743883,
+        0.0016550840809941292
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 8.679999999999568,
+      "wall_duration": 0.46303458302281797,
+      "recoveries": 0,
+      "seed": 98,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5512,
+        -0.2993,
+        0.4279
+      ],
+      "detect_error_m": 0.0028974317276539677,
+      "planning_times": [
+        0.0014795419992879033,
+        0.016521124984137714,
+        0.0008690840331837535
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    },
+    {
+      "success": true,
+      "failure_reason": null,
+      "sim_duration": 9.395999999999807,
+      "wall_duration": 0.474056874983944,
+      "recoveries": 0,
+      "seed": 99,
+      "object": "red_cube",
+      "destination": "right_bin",
+      "physics_in_bin": true,
+      "object_position": [
+        0.5513,
+        -0.2984,
+        0.4279
+      ],
+      "detect_error_m": 0.0034011700307552337,
+      "planning_times": [
+        0.00302175001706928,
+        0.012385374982841313,
+        0.0009602920617908239
+      ],
+      "recording_dir": null,
+      "scene": "random"
+    }
+  ],
+  "notes": [
+    "All trials use vision perception (RGB-D) for object localisation and placement verification.",
+    "physics_in_bin is checked from ground-truth simulation state and is the authority for success."
+  ]
+}

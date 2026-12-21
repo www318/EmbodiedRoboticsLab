@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodied-robotics-lab"
+version = "0.3.0"
+description = "Embodied Robotics Lab: simulation-first autonomous manipulation stack (FR5 -> Franka Panda in MuJoCo)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.26,<2.3",
+    "scipy>=1.13",
+    "mujoco>=3.2,<3.5",
+    "opencv-python-headless>=4.10",
+    "pyyaml>=6.0",
+    "h5py>=3.10",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "websockets>=12",
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.6",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+erl = "apps.cli.main:main"
+
+[tool.setuptools.packages.find]
+include = [
+    "robotics*",
+    "simulation*",
+    "hardware*",
+    "runtime*",
+    "intelligence*",
+    "recording*",
+    "apps*",
+    "assets*",
+]
+
+[tool.setuptools.package-data]
+apps = [
+    "web-console/dist/*",
+    "web-console/dist/assets/*",
+]
+assets = [
+    "*.md",
+    "scenes/*.xml",
+    "objects/*",
+    "textures/*",
+    "robots/franka_emika_panda/*.xml",
+    "robots/franka_emika_panda/*.md",
+    "robots/franka_emika_panda/LICENSE",
+    "robots/franka_emika_panda/assets/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "sim: tests requiring MuJoCo simulation",
+    "e2e: full pick-and-place end-to-end tests",
+    "slow: long-running benchmarks",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.coverage.run]
+source = ["robotics", "simulation", "hardware", "runtime", "intelligence", "recording"]
+omit = ["*/tests/*"]

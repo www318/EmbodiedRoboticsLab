@@ -1,0 +1,4 @@
+=== benchmark summary (V2.1, 2026-12-21) ===
+   all: trials=120 success_rate=1.000 physics_in_bin_rate=1.000 mean_sim=9.15s mean_wall=0.47s planning_p95=21.8ms detect_mean_err=3.24mm recoveries=0 failures={}
+ fixed: trials=20 success_rate=1.000 physics_in_bin_rate=1.000 mean_sim=9.59s mean_wall=0.49s planning_p95=22.4ms detect_mean_err=3.70mm recoveries=0 failures={}
+random: trials=100 success_rate=1.000 physics_in_bin_rate=1.000 mean_sim=9.06s mean_wall=0.47s planning_p95=19.7ms detect_mean_err=3.14mm recoveries=0 failures={}

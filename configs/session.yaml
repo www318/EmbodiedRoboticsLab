@@ -1,0 +1,31 @@
+# Session / runtime defaults for the tabletop pick-and-place system.
+scene_path: null
+randomize: false
+obstacle: true
+perception_mode: vision
+seed: null
+camera_id: rgbd
+record: true
+recordings_dir: recordings
+task_timeout: 120.0
+max_recoveries: 2
+
+runtime:
+  physics_hz: 500.0
+  control_hz: 100.0
+  camera_hz: 30.0
+  trajectory_settle_time: 0.45
+  trajectory_tolerance: 0.02
+  trajectory_timeout_margin: 1.0
+  watchdog_timeout: 0.25
+  max_joint_velocity: 6.0
+
+planner:
+  step_size: 0.25
+  max_iterations: 1500
+  goal_bias: 0.1
+  timeout: 3.0
+  collision_resolution: 0.05
+  shortcut_iterations: 80
+  simplify: true
+  seed: 1
