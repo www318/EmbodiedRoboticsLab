@@ -6,6 +6,16 @@
 
 [三维场景](apps/web-console/src/pages/Scene.tsx) · [运动规划](robotics/planning) · [端到端测试](tests/e2e/test_pick_and_place.py) · [抓放记录](experiments/benchmark_results.json) · [模型来源与许可](assets/THIRD_PARTY_LICENSES.md)
 
+## 界面预览
+
+| 系统概览 | 三维工作台 |
+|---|---|
+| ![系统概览](docs/screenshots/overview.png) | ![三维工作台](docs/screenshots/scene.png) |
+
+抓取放置演示（本地 MuJoCo 仿真，`make serve` 启动工作台后运行「运行抓取演示」）：
+
+![抓取放置演示](docs/screenshots/demo.gif)
+
 ## 仿真结果
 
 固定场景 20 次、随机场景 100 次，均以物体实际落入目标容器判定成功。下表为仓库记录的本地仿真数据，未开展真机验证。
