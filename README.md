@@ -1,8 +1,14 @@
-# Embodied Robotics Lab（ERL）· V0/V1/V2 + V2.1 交付版本
+# Embodied Robotics Lab · 机械臂视觉抓取与仿真工作台
 
-仿真优先的具身智能机械臂平台。第一版（V0 + V1：ERL-00 ～ ERL-15）已经完成：
+**Python · MuJoCo · OpenCV · FastAPI · React · Three.js**
 
-> **`make demo`** 后，Franka Panda 七轴机械臂在 MuJoCo 中通过 RGB-D 相机视觉识别红色方块，完成 IK、RRT-Connect 无碰撞运动规划、100 Hz 关节 PD + 重力补偿控制、物理夹爪接触抓取、抬升、搬运、放入右侧容器，并用视觉重检测验证放置结果。全过程约 **9.2 s 仿真时间 / 0.5 s 墙钟时间**（V2.1 优化前为 16.2 s），无需 GPU、无需云端 LLM、无需真实机械臂。
+输入「找到红色方块，绕开障碍物，放进右侧容器」，工作台会展示机械臂从定位到放置的全过程。切换三维图层，对比视觉估计、运动轨迹和仿真真值，可以定位偏差出现在感知、规划还是夹取阶段。
+
+[三维场景](apps/web-console/src/pages/Scene.tsx) · [运动规划](robotics/planning) · [端到端测试](tests/e2e/test_pick_and_place.py) · [抓放记录](experiments/benchmark_results.json) · [模型来源与许可](assets/THIRD_PARTY_LICENSES.md)
+
+## 仿真结果
+
+固定场景 20 次、随机场景 100 次，均以物体实际落入目标容器判定成功。下表为仓库记录的本地仿真数据，未开展真机验证。
 
 | 指标 | 本次实际运行结果 | 证据 |
 | ---- | ---------------- | ---- |
